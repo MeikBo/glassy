@@ -1,0 +1,14 @@
+.raster-offen { display: grid; gap: 1.2rem; align-content: start; height: 100%; overflow: auto; }
+.einkauf { overflow: auto; }
+.raster-uebersicht:not(:has(.m-strom)) .m-klima { grid-column-end: span 9; }
+.raster-einrichten { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 1.2rem; height: 100%; }
+.raster-einrichten > div { display: flex; flex-direction: column; gap: 1.2rem; overflow: auto; min-height: 0; padding-bottom: .4rem; }
+.raster-einrichten .modul { flex: none; }
+.raster-einrichten > .er-fuss { grid-column: 1 / -1; flex-direction: row; justify-content: flex-end; }
+.er-feld { display: grid; gap: .3rem; margin-top: .8rem; font-weight: 600; }
+.er-feld input, .er-feld select { font: inherit; font-weight: 400; min-height: 2.8rem; padding: .4rem .8rem; border-radius: .9rem; border: 1px solid rgba(96,88,80,.25); background: rgba(255,255,255,.6); color: inherit; width: 100%; }
+.er-raum + .er-raum { margin-top: 1.1rem; }
+.er-raum li:first-child b { font-size: 1.1rem; }
+.raster-einrichten .zeile { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.raster-einrichten ul.zeilen { flex: none; height: auto; }
+.raster-uebersicht .einkauf.m-strom { grid-area: s; }

@@ -1,0 +1,90 @@
+
+
+
+html.dst .szene { background: var(--bg-rand, #c8c1b7) var(--hg) var(--bg-pos, center) / var(--bg-size, cover) no-repeat; }
+
+
+html.dst.ipad .modul.glas, html.dst.ipad .glas.gp-karte, html.dst.leicht .glas { background: linear-gradient(142deg, rgba(255,253,250,var(--dst-a1,.78)), rgba(240,236,230,var(--dst-a2,.66))); }
+
+
+html.dst-menue #darstellung { display: none; }
+
+
+.nutzer-pop .dst-zeile { margin-top: .3rem; padding-top: .7rem; border-top: 1px solid var(--linie); border-radius: 0 0 .9rem .9rem; }
+.nutzer-pop .dst-zeile small { color: var(--ink-2); }
+
+
+html.dst:not(.ipad):not(.leicht) .glas-pop { -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); }
+
+
+.dst-panel { position: fixed; z-index: 40; left: var(--dst-links, 23rem); bottom: 1.3rem; width: 23.5rem; max-height: calc(100vh - 2.6rem); overflow: auto; padding: 1.05rem 1.1rem 1rem; border-radius: 1.6rem; color: var(--ink);
+  background: linear-gradient(150deg, rgba(255,254,252,.86), rgba(246,242,236,.78));
+  -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4);
+  box-shadow: inset 1px 1px 1px -.5px rgba(255,255,255,.95), inset 0 0 0 .5px rgba(255,255,255,.6), 0 0 0 .5px rgba(64,54,44,.2), 0 1.9rem 3.2rem -1.4rem rgba(38,32,26,.5), 0 .45rem 1rem -.35rem rgba(38,32,26,.24); }
+.dst-panel[hidden] { display: none; }
+@media (max-width: 860px) { .dst-panel { left: 50%; transform: translateX(-50%); width: min(23.5rem, calc(100vw - 1.6rem)); } }
+.dst-kopf { display: flex; align-items: center; justify-content: space-between; margin-bottom: .55rem; }
+.dst-kopf h2 { font-size: 1.12rem; font-weight: 720; letter-spacing: -.005em; }
+.dst-zu { width: 2.1rem; height: 2.1rem; border-radius: 50%; font-size: 1.35rem; line-height: 1; color: var(--ink-2); display: grid; place-items: center; }
+.dst-zu:hover { background: rgba(255,255,255,.7); }
+.dst-gruppe { padding: .7rem 0 .75rem; border-top: 1px solid var(--linie); }
+.dst-gruppe h3 { font-size: .86rem; font-weight: 700; color: var(--ink-2); margin-bottom: .5rem; }
+.dst-panel .d-segment { width: 100%; }
+.dst-bilder { display: grid; grid-template-columns: repeat(3, 1fr); gap: .55rem; }
+.dst-bildwrap { position: relative; min-width: 0; } .dst-bildwrap .dst-bild { width: 100%; display: block; }
+.dst-bild { position: relative; border-radius: .85rem; overflow: hidden; aspect-ratio: 16 / 9; padding: 0; box-shadow: 0 0 0 1px rgba(64,54,44,.22), 0 .3rem .6rem -.3rem rgba(38,32,26,.5); }
+.dst-bild img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dst-bild[aria-checked="true"] { box-shadow: 0 0 0 2.5px #fff, 0 0 0 4.5px var(--orange-2), 0 .3rem .7rem -.3rem rgba(38,32,26,.55); }
+.dst-bild:focus-visible, .dst-panel .regler:focus-visible, .dst-panel .d-segment button:focus-visible, .dst-fuss .knopf:focus-visible, .dst-zu:focus-visible { outline: 2.5px solid var(--orange-2); outline-offset: 2px; }
+.dst-regler + .dst-regler { margin-top: .75rem; }
+.dst-r-kopf { display: flex; justify-content: space-between; align-items: baseline; font-size: .9rem; font-weight: 620; }
+.dst-r-kopf output { color: var(--ink-2); font-weight: 600; font-variant-numeric: tabular-nums; }
+.dst-r-enden { display: flex; justify-content: space-between; font-size: .74rem; color: var(--ink-3); }
+.dst-hinweis { font-size: .76rem; color: var(--ink-3); line-height: 1.35; margin-top: .5rem; }
+.dst-fuss { padding-top: .75rem; border-top: 1px solid var(--linie); }
+.dst-fuss .knopf { width: 100%; justify-content: center; gap: .5rem; }
+.dst-fuss .knopf svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
+.dst-fuss .dst-hinweis { margin-top: .6rem; text-align: center; }
+.dst-panel .d-segment button { text-align: center; }
+
+
+html.dst .buehne.schmal .nutzer-pop button > span:last-child { display: none; }
+html.dst .buehne.schmal .nutzer-pop button { justify-content: center; padding-inline: 0; }
+html.dst .buehne.schmal .nutzer-pop .dst-zeile { gap: 0; }
+
+
+.dst-panel .d-segment--3 { grid-template-columns: repeat(3, 1fr); }
+
+
+.dst-gruppe h3 { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; }
+.dst-version { font-size: .78rem; font-weight: 600; letter-spacing: .01em; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+
+.dst-bildpanel > summary { list-style: none; cursor: pointer; }
+.dst-bildpanel > summary::-webkit-details-marker { display: none; }
+.dst-bildpanel > summary h3 { margin-bottom: 0; }
+.dst-bildpanel > summary h3::before { content: "▸"; display: inline-block; width: .9rem; color: var(--ink-3); transition: transform .15s; }
+.dst-bildpanel[open] > summary h3::before { transform: rotate(90deg); }
+.dst-bildpanel > summary h3 .dst-version { margin-left: auto; }
+.dst-bildpanel[open] > summary { margin-bottom: .55rem; }
+.dst-bildpanel .dst-regler { margin-top: .75rem; }
+.dst-bildpanel .regler:disabled { opacity: .4; }
+.dst-bild-reset { margin-top: .7rem; width: 100%; justify-content: center; }
+.dst-bildpanel.dst-angepasst > summary h3 .dst-version::after { content: " · geändert"; color: var(--orange-2); }
+@media (prefers-reduced-motion: reduce) { .dst-bildpanel > summary h3::before { transition: none; } }
+.dst-bild-reset { gap: .5rem; } .dst-bild-reset svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
+.dst-panel .dst-bild-reset:focus-visible { outline: 2.5px solid var(--orange-2); outline-offset: 2px; }
+
+
+.dst-bild-neu { display: grid; place-content: center; justify-items: center; gap: .1rem; background: rgba(255,255,255,.45); color: var(--ink-2); }
+.dst-bild-neu span { font-size: 1.5rem; line-height: 1; font-weight: 300; } .dst-bild-neu small { font-size: .7rem; font-weight: 600; }
+.dst-bild-x { position: absolute; top: .25rem; right: .25rem; min-width: 1.45rem; height: 1.45rem; padding: 0 .35rem; border-radius: 99px; display: grid; place-items: center; font-size: .95rem; line-height: 1; font-weight: 600;
+  color: #fff; background: rgba(38,32,26,.58); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.dst-bild-x:hover { background: rgba(38,32,26,.78); } .dst-bild-x--frage { font-size: .68rem; background: #b3382c; }
+.dst-bild-x:focus-visible, .dst-bild-neu:focus-visible { outline: 2.5px solid var(--orange-2); outline-offset: 2px; }
+.dst-bildwrap .dst-bild-neu { display: grid; }
+
+
+.dst-diag { width: 100%; justify-content: center; gap: .5rem; }
+.dst-diag svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
+.dst-diag:disabled { opacity: .6; }

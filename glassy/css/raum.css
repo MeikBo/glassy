@@ -1,0 +1,34 @@
+
+.raster-raum2 { height: 100%; display: grid; gap: 1rem; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.rm-links, .rm-rechts { display: flex; flex-direction: column; gap: 1rem; min-height: 0; }
+.rm-links .raum-klima { flex: 1 1 0; min-height: 0; }
+.rm-rechts > .modul { flex: none; }
+.rm-links .raum-kopf { margin-bottom: .4rem; align-items: center; }
+.rm-stats { display: grid; gap: .1rem; margin-left: auto; text-align: right; }
+.rm-stats dt { font-size: .72rem; color: var(--ink-3); } .rm-stats dd { font-size: .9rem; font-weight: 640; margin-bottom: .25rem; }
+.rm-links .chart-huelle { flex: 1; min-height: 5rem; }
+.rm-heiz, .rm-jarvis { flex: none; }
+.rm-heiz { display: grid; grid-template-columns: 1fr auto; align-items: center; row-gap: .5rem; column-gap: 1rem; }
+.rm-heiz .modul-kopf { grid-column: 1 / -1; margin-bottom: 0; }
+.rm-soll { display: flex; align-items: center; gap: .7rem; }
+.rm-soll .dial-soll { display: grid; justify-items: center; min-width: 6.5rem; } .rm-soll .dial-soll b { font-size: 1.9rem; font-weight: 650; letter-spacing: -.03em; line-height: 1; } .rm-soll .dial-soll small { font-size: .74rem; color: var(--ink-2); }
+.rm-mini { display: flex; gap: 1.2rem; } .rm-mini dt { font-size: .74rem; color: var(--ink-3); } .rm-mini dd { font-weight: 650; margin-top: .15rem; }
+.rm-jarvis { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .6rem .9rem; }
+.rm-jz { display: flex; align-items: center; gap: .8rem; min-width: 0; }
+.rm-jvol { display: flex; align-items: center; gap: .5rem; } .rm-jwert { min-width: 3rem; text-align: center; font-weight: 640; }
+.rm-stumm { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-weight: 600; font-size: .92rem; padding-top: .4rem; border-top: 1px solid var(--linie); }
+.rm-rechts .zeilen { grid-template-columns: 1fr; }
+.raster-raum2 .raum-licht .zeilen { grid-template-columns: 1fr 1fr; column-gap: 1.6rem; }
+.rm-kueche .raum-licht .zeilen, .rm-schlafzimmer .raum-licht .zeilen, .rm-bad .raum-licht .zeilen, .rm-flur .raum-licht .zeilen { grid-template-columns: 1fr; }
+.rm-rechts .rm-zeilen { grid-template-columns: 1fr; }
+.rm-timer { grid-template-columns: auto minmax(0, 1fr) auto; }
+.rm-tk { display: flex; gap: .35rem; } .rm-tk .knopf { height: 2.2rem; padding: 0 .75rem; font-size: .82rem; }
+.rm-rest { color: #b04c07; font-weight: 650; font-size: .85rem; }
+.rm-link { margin-top: .6rem; align-self: flex-start; }
+.rm-wzeit { font-size: 3.2rem; font-weight: 650; letter-spacing: -.04em; line-height: 1; margin: .2rem 0 .3rem; } .rm-wzeit small { font-size: .35em; color: var(--ink-2); letter-spacing: 0; } .rm-wzeit.aus { opacity: .45; }
+.rm-wk { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+.rm-dz input { font: inherit; font-size: 2.2rem; font-weight: 650; padding: .4rem .8rem; border-radius: 1rem; border: 0; background: rgba(255,255,255,.6); box-shadow: inset 0 1.5px 3px rgba(78,70,62,.22); width: 100%; margin: .6rem 0; }
+.rm-optionen { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; margin: .8rem 0; }
+.rm-optionen .knopf { width: 100%; }
+.rm-dart { height: 2.2rem; font-size: .82rem; }
+.raster-raum2 .zeile .schloss { color: var(--ink-3); }

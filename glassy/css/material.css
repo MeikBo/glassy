@@ -1,0 +1,56 @@
+
+
+html.mat-a { --m-f1: .30; --m-f2: .16; --m-f3: .12; --m-licht: .40; --m-blur: 16; --m-blur-seite: 14; --m-sat: 1.35; --m-hell: 1.06; --m-bricht: 1;   --m-kante: 1;   --m-tiefe: 1;   --m-pop1: .76; --m-pop2: .62; }
+html.mat-b { --m-f1: .20; --m-f2: .09; --m-f3: .06; --m-licht: .34; --m-blur: 12; --m-blur-seite: 11; --m-sat: 1.5;  --m-hell: 1.08; --m-bricht: 1.1; --m-kante: 1.1; --m-tiefe: 1.1; --m-pop1: .68; --m-pop2: .54; }
+html.mat-c { --m-f1: .12; --m-f2: .04; --m-f3: .02; --m-licht: .28; --m-blur: 8;  --m-blur-seite: 8;  --m-sat: 1.65; --m-hell: 1.10; --m-bricht: 1.2; --m-kante: 1.25; --m-tiefe: 1.2; --m-pop1: .58; --m-pop2: .44; }
+
+html.mat-d { --m-f1: .07; --m-f2: .025; --m-f3: .01; --m-licht: .28; --m-blur: 4.5;  --m-blur-seite: 4.5;  --m-sat: 1.65; --m-hell: 1.10; --m-bricht: 1.2; --m-kante: 1.25; --m-tiefe: 1.2; --m-pop1: .58; --m-pop2: .44; }
+
+html[class*="mat-"]:not(.leicht):not(.ipad) .glas:not(.glas-pop) {
+  
+  background:
+    radial-gradient(120% 75% at 6% -6%, rgba(255,255,255,var(--m-licht)), rgba(255,255,255,0) 60%),
+    linear-gradient(152deg, rgba(255,255,255,var(--m-f1)) 0%, rgba(255,252,247,var(--m-f2)) 52%, rgba(248,242,234,var(--m-f3)) 100%),
+    
+    var(--m-lese, none) var(--lese-pos, center) / var(--lese-size, cover) no-repeat fixed;
+  -webkit-backdrop-filter: blur(calc(var(--m-blur) * 1px)) saturate(var(--m-sat)) brightness(var(--m-hell)) contrast(var(--m-kontrast, 1));
+  backdrop-filter: blur(calc(var(--m-blur) * 1px)) saturate(var(--m-sat)) brightness(var(--m-hell)) contrast(var(--m-kontrast, 1));
+  box-shadow:
+    
+    inset 1px 1px 1px -.5px rgba(255,255,255, calc(.95 * var(--m-kante))),
+    inset -1px -1px 1px -.5px rgba(255,255,255, calc(.6 * var(--m-kante))),
+    inset 0 0 0 .5px rgba(255,255,255, calc(.42 * var(--m-kante))),
+    
+    inset 0 0 1.5rem -.5rem rgba(255,255,255, calc(.30 * var(--m-kante))),
+    
+    inset 0 -1.4rem 1.8rem -1.4rem rgba(70,56,42, .14),
+    
+    0 0 0 .5px rgba(64,54,44, calc(.16 * var(--m-kante))),
+    0 1.9rem 3.2rem -1.5rem rgba(38,32,26, calc(.40 * var(--m-tiefe))),
+    0 .45rem 1rem -.35rem rgba(38,32,26, calc(.20 * var(--m-tiefe)));
+}
+
+html[class*="mat-"]:not(.leicht):not(.ipad) .glas:not(.glas-pop)::before {
+  padding: 1px;
+  background: linear-gradient(135deg,
+    rgba(255,255,255, calc(.95 * var(--m-kante))) 0%,
+    rgba(255,232,212, calc(.50 * var(--m-kante))) 12%,
+    rgba(255,255,255, .08) 38%,
+    rgba(255,255,255, .05) 62%,
+    rgba(208,226,255, calc(.45 * var(--m-kante))) 88%,
+    rgba(255,255,255, calc(.80 * var(--m-kante))) 100%);
+}
+
+html[class*="mat-"]:not(.leicht):not(.ipad) .glas:not(.glas-pop)::after {
+  background:
+    radial-gradient(110% 60% at 10% -12%, rgba(255,255,255,.42), rgba(255,255,255,0) 62%),
+    linear-gradient(116deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.13) 38%, rgba(255,255,255,0) 46%),
+    radial-gradient(70% 40% at 100% 108%, rgba(255,226,196,.16), rgba(255,226,196,0) 70%);
+  mix-blend-mode: soft-light; opacity: 1;
+}
+
+html[class*="mat-"]:not(.leicht):not(.ipad) .glas-pop {
+  background: linear-gradient(145deg, rgba(255,253,250,var(--m-pop1)), rgba(244,239,232,var(--m-pop2)));
+  -webkit-backdrop-filter: blur(calc(var(--m-blur) * 1px)) saturate(var(--m-sat)) brightness(var(--m-hell)) contrast(var(--m-kontrast, 1));
+  backdrop-filter: blur(calc(var(--m-blur) * 1px)) saturate(var(--m-sat)) brightness(var(--m-hell)) contrast(var(--m-kontrast, 1));
+}

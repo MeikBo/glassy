@@ -1,0 +1,32 @@
+
+.ri { --ri: 36px; position: relative; flex: none; display: inline-block; height: var(--ri); aspect-ratio: 216 / 234; vertical-align: middle; pointer-events: none; user-select: none; }
+.ri > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; -webkit-user-drag: none; transition: opacity .25s ease; }
+.ri-an { opacity: 0; }
+.ri[data-zustand="an"] .ri-an { opacity: 1; }
+.ri[data-zustand="an"] .ri-aus { opacity: 0; }
+.ri[data-zustand="unbekannt"] { opacity: .5; }
+@media (prefers-reduced-motion: reduce) { .ri > img { transition: none; } }
+
+
+.unterpunkte .punkt .ri { margin: -.15rem -.1rem -.15rem -.15rem; }
+
+.modul-kopf > .ri { margin: -.4rem .1rem -.4rem -.2rem; }
+
+
+html.kopf-neu .haupt-kopf.hat-raum { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: .85rem; }
+html.kopf-neu .haupt-kopf.hat-raum .kf-raum { grid-column: 1; grid-row: 1 / 3; align-self: center; display: flex; margin: -.2rem 0 -.3rem -.1rem; }
+html.kopf-neu .haupt-kopf.hat-raum .kf-titel, html.kopf-neu .haupt-kopf.hat-raum .kf-mitte { grid-column: 2; }
+html.kopf-neu .haupt-kopf.hat-raum .uhr, html.kopf-neu .haupt-kopf.hat-raum .datum, html.kopf-neu .haupt-kopf.hat-raum .kf-zeit > :not(.uhr):not(.datum):not(.kf-trenn) { grid-column: 3; }
+.kf-raum .ri { filter: drop-shadow(0 1px 3px rgba(40, 32, 24, .18)); }
+
+
+.raum-kopf > .ri--gross { margin: -.3rem .2rem -.3rem -.2rem; }
+
+
+.kapsel > .k-raum { margin: -.3rem 0 -.2rem; }
+
+
+.lk--unbekannt .lk-bild { opacity: .5; }
+
+
+.suche-ergebnis button > .ri { margin: -.25rem -.2rem -.25rem -.25rem; }

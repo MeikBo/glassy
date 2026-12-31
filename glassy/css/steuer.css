@@ -1,0 +1,44 @@
+
+.alarm-knoepfe:has(.alarm-aktion) { grid-template-columns: minmax(0, 1fr); }
+.alarm-aktion { grid-template-columns: auto 1fr; grid-template-rows: auto auto; justify-items: start; text-align: left; align-items: center; column-gap: .9rem; padding: .8rem 1.1rem; }
+.alarm-aktion .ico { grid-row: 1 / 3; }
+.alarm-aktion.scharf { background: linear-gradient(180deg, rgba(255,232,230,.95), rgba(250,208,203,.55)); box-shadow: inset 0 1px 0 #fff, 0 0 0 1.5px rgba(214,68,60,.5); }
+.alarm-aktion.frei { background: linear-gradient(180deg, rgba(225,247,232,.95), rgba(205,238,216,.55)); box-shadow: inset 0 1px 0 #fff, 0 0 0 1.5px rgba(47,170,98,.55); }
+.steuer-dlg { display: grid; gap: .9rem; }
+.steuer-kopf { display: flex; align-items: center; gap: .9rem; } .steuer-kopf h2 { font-size: 1.3rem; }
+.steuer-frage { font-size: 1.02rem; line-height: 1.45; color: var(--ink); }
+.steuer-match { padding: .6rem .8rem; border-radius: .9rem; background: rgba(255,226,222,.85); box-shadow: inset 0 0 0 1px rgba(214,68,60,.5); color: #8a1f1a; font-size: .95rem; }
+.steuer-probe { font-size: .84rem; color: var(--ink-2); padding: .35rem .7rem; border-radius: .7rem; background: rgba(255,254,252,.6); box-shadow: inset 0 0 0 1px var(--linie); justify-self: start; }
+.steuer-dlg.hoch .steuer-ja { box-shadow: inset 0 0 0 2px rgba(214,68,60,.6); }
+.steuer-ja[disabled] { opacity: .45; }
+.steuer-ja { min-width: 9.5rem; font-weight: 680; }
+.steuer-dlg .dlg-knoepfe button { padding: .7rem 1.3rem; border-radius: 1rem; font: inherit; font-size: .98rem; font-weight: 640; color: var(--ink); }
+.steuer-dlg .steuer-ja { color: #fff; background: linear-gradient(180deg, #4f9bff, #2a6fe0); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 .5rem 1rem -.45rem rgba(42,111,224,.8); }
+.steuer-dlg--red .steuer-ja { background: linear-gradient(180deg, #ff7a6e, #d9382c); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 .5rem 1rem -.45rem rgba(217,56,44,.8); }
+.steuer-dlg--orange .steuer-ja, .steuer-dlg--gold .steuer-ja { background: linear-gradient(180deg, #ffb066, #ec7a1c); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 .5rem 1rem -.45rem rgba(236,122,28,.8); }
+.steuer-dlg--green .steuer-ja { background: linear-gradient(180deg, #5fd187, #27a35a); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 .5rem 1rem -.45rem rgba(39,163,90,.8); }
+.steuer-dlg--violet .steuer-ja { background: linear-gradient(180deg, #a98bff, #7650e0); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 .5rem 1rem -.45rem rgba(118,80,224,.8); }
+.sys-knopf[disabled] { opacity: .5; cursor: default; }
+.steuer-kopf h2 { color: var(--ink); }
+
+
+.ek-neu { display: flex; gap: .5rem; margin-top: .75rem; align-items: center; }
+.ek-neu input { flex: 1; min-width: 0; padding: .55rem .8rem; border-radius: 12px; border: 1px solid rgba(90, 60, 40, .22); background: rgba(255, 255, 255, .5); font: inherit; color: inherit; }
+.ek-neu input:focus-visible { outline: 2px solid var(--akzent, #c58a3a); outline-offset: 1px; }
+
+
+.rm-frei { display: inline-flex; align-items: center; gap: .35rem; }
+.rm-frei input { width: 4.6rem; padding: .45rem .6rem; border-radius: 12px; border: 1px solid rgba(90, 60, 40, .22); background: rgba(255, 255, 255, .5); font: inherit; color: inherit; text-align: right; }
+.rm-frei input:focus-visible { outline: 2px solid var(--akzent, #c58a3a); outline-offset: 1px; }
+
+
+.licht-alle-aus { margin-left: auto; white-space: nowrap; flex: none; }
+.fb-zurueck { white-space: nowrap; align-self: flex-start; margin-top: .7rem; }
+
+.ek-mail { margin-top: .6rem; width: 100%; justify-content: center; white-space: nowrap; }
+
+
+.ek-dlg { width: min(30rem, 84vw); }
+.ek-dlg-kopf { display: flex; align-items: center; gap: .7rem; margin-bottom: .6rem; } .ek-dlg-kopf h2 { margin: 0; } .ek-dlg-kopf .klein { margin-left: auto; }
+.ek-dlg-liste { max-height: 42vh; overflow: auto; overscroll-behavior: contain; }
+.ek-dlg .dlg-knoepfe { margin-top: .8rem; }

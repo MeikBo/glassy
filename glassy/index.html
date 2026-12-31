@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glassy</title>
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="css/style.css?v=202612311311">
+<link rel="stylesheet" href="css/seiten.css?v=202612311311">
+<link rel="stylesheet" href="css/seiten2.css?v=202612311311">
+<link rel="stylesheet" href="css/musik.css?v=202612311311">
+<link rel="stylesheet" href="css/wetter.css?v=202612311311">
+<link rel="stylesheet" href="css/kalender.css?v=202612311311">
+<link rel="stylesheet" href="css/raum.css?v=202612311311">
+<link rel="stylesheet" href="css/material.css?v=202612311311">
+<link rel="stylesheet" href="css/darstellung.css?v=202612311311">
+<link rel="stylesheet" href="css/raum-icons.css?v=202612311311">
+<link rel="stylesheet" href="css/licht-kacheln.css?v=202612311311">
+<link rel="stylesheet" href="css/kopf-neu.css?v=202612311311">
+<link rel="stylesheet" href="css/steuer.css?v=202612311311">
+<link rel="stylesheet" href="css/wetter-neu.css?v=202612311311">
+<link rel="stylesheet" href="css/zusatz.css?v=202612311311">
+<script src="js/darstellung-kern.js?v=202612311311"></script>
+<script>document.documentElement.classList.add("licht-kacheln", "kopf-neu");</script>
+</head>
+<body>
+<!-- gemeinsame Verläufe für Icons + Filter für Glas-Verzerrung -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffeede" stop-opacity=".92"/></linearGradient>
+    <linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff2b0"/><stop offset=".55" stop-color="#ffc83d"/><stop offset="1" stop-color="#f08f10"/></linearGradient>
+    <linearGradient id="g-wolke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6dbe6"/></linearGradient>
+  </defs>
+  <defs id="filter-lager"></defs>
+</svg>
+
+<div class="buehne" id="buehne">
+  <div class="szene" aria-hidden="true"></div>
+
+  <aside class="seite glas" id="seite" aria-label="Hauptmenü">
+    <header class="kopf">
+      <span class="marke" id="marke"></span>
+      <div class="kopf-text"><b id="kopf-titel">Zuhause</b><small id="kopf-unter">Zuhause</small></div>
+      <span class="pille" id="pille-daheim">–</span>
+      <button class="einklappen" id="einklappen" aria-label="Menü einklappen" title="Menü einklappen"></button>
+    </header>
+
+    <div class="suche" id="suche-box">
+      <span class="suche-icon" data-icon="search"></span>
+      <input id="suche" type="search" placeholder="Suchen" autocomplete="off" aria-label="Suchen: Räume, Lichter, Geräte">
+      <kbd id="suche-kbd">⌘K</kbd>
+      <div class="suche-ergebnis glas-pop" id="suche-ergebnis" hidden></div>
+    </div>
+
+    <nav class="nav" id="nav" aria-label="Seiten">
+      <span class="linse" id="linse" aria-hidden="true"></span>
+      <div id="nav-liste"></div>
+    </nav>
+
+    <div class="seite-unten">
+      <div class="spieler" id="spieler"></div>
+      <div class="modus" id="modus"></div>
+      <button class="nutzer" id="nutzer" aria-haspopup="true"></button>
+      <div class="nutzer-pop glas-pop" id="nutzer-pop" hidden></div>
+    </div>
+  </aside>
+
+  <main class="haupt" id="haupt">
+    <header class="haupt-kopf" id="haupt-kopf"></header>
+    <div class="inhalt" id="inhalt" tabindex="-1"></div>
+  </main>
+</div>
+
+<div class="hinweis-toast glas-pop" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script>document.write('<script src="einstellungen.js?t=' + Date.now() + '"><\/script>')</script>
+<script src="js/icons.js?v=202612311311"></script>
+<script>window.GLASSY_SKRIPTE = ['js/glass.js?v=202612311311', 'js/kern.js?v=202612311311', 'js/raum-icons.js?v=202612311311', 'js/bausteine.js?v=202612311311', 'js/uebersicht.js?v=202612311311', 'js/seiten.js?v=202612311311', 'js/hilfen2.js?v=202612311311', 'js/steuer.js?v=202612311311', 'js/kalender.js?v=202612311311', 'js/raum.js?v=202612311311', 'js/darstellung.js?v=202612311311', 'js/wetter-neu.js?v=202612311311', 'js/einrichten.js?v=202612311311', 'js/zusatz.js?v=202612311311'];</script>
+<script src="js/verbindung.js?v=202612311311"></script>
+</body>
+</html>
